@@ -5,6 +5,7 @@ Elle illustre les bonnes pratiques : appel API asynchrone, gestion des états de
 
 ---
 
+![Aperçu Application](https://raw.githubusercontent.com/username/project/main/Capture.PNG)
 ## 🚀 Fonctionnalités
 
 - Affichage d'une grille de produits avec image, titre, description et prix
