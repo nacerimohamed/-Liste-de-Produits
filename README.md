@@ -46,7 +46,12 @@ src/
 ```bash
 git clone <url-du-repo>
 cd <nom-du-dossier>
+```
+🌐 API utilisée
 
+L'application consomme l'endpoint suivant :
+
+GET https://fakestoreapi.com/products
 
 
 
