@@ -4,8 +4,8 @@ Une application React simple qui affiche une liste de produits récupérés depu
 Elle illustre les bonnes pratiques : appel API asynchrone, gestion des états de chargement et d'erreur, tests unitaires, et une interface utilisateur moderne et responsive.
 
 ---
+![Aperçu Application](Capturex.PNG)
 
-![Aperçu Application](https://raw.githubusercontent.com/username/project/main/Capture.PNG)
 ## 🚀 Fonctionnalités
 
 - Affichage d'une grille de produits avec image, titre, description et prix
